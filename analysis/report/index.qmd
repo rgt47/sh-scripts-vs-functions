@@ -845,4 +845,5 @@ Recommended reading order:
 
 1. **Post 41: Refactoring a Personal Toolbox: Scripts versus Shell Functions** (this post)
 2. Post 43: [A Mac Workflow for Tracking Daily Research Progress](../sh-daily-research-log/)
+3. [Two Git Guardrails: Auto-Push on Commit and a Check on the Way Out](../sh-autopush-and-leave-check/)
 
